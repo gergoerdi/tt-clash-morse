@@ -1,20 +1,15 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works
+See https://github.com/gergoerdi/clash-morse for the original source
+code in Clash. The generated Verilog is simply dropped into the
+default Tiny Tapeout template, with the serial input and the LED
+output wired up.
 
 ## How to test
 
-Explain how to use your project
+Connect via serial-over-USB, using 9600 bps, 8 data bits, 1 stop bit,
+no parity bit
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None needed
